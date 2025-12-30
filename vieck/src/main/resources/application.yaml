@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: vieck
+  redis:
+    host: localhost
+    port: 6379
+
+server:
+  port: 8081
